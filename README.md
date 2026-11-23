@@ -215,7 +215,7 @@ else:
     print(f"✅ Cargando modelo desde: {MODEL_PATH}")
 
 
-FIREBASE_URL = "https://dyslexialift-default-rtdb.firebaseio.com/"
+FIREBASE_URL = ""
 
 
 def enviar_datos_firebase(ruta, data, id_token):
