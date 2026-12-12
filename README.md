@@ -1,4 +1,4 @@
-# otra-ia-local-dos-memorias-largo-plazo-y-corto-plazo-
+# otra-ia-local-dos-memorias-largo-plazo-y-corto-plazo-/# another-local-ai-with-two-types-of-memory-long-term-and-short-term-
 Nombre de aria nivel de respuetas 
 
 import os
